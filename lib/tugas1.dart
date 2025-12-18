@@ -37,13 +37,13 @@ void main () {
       sentence[31] +
       sentence[32] +
       sentence[33];
-  print("fisrtWorld: " + fisrtWorld);
-  print("secondWorld: " + secondWorld);
-  print("thirdWorld: " + thirdWorld);
-  print("fourthWorld: " + fourthWorld);
-  print("fifthWorld: " + fifthWorld);
-  print("sixthWorld: " + sixthWorld);
-  print("seventhWorld: " + seventhWorld);
+  print("fisrtWorld: $fisrtWorld");
+  print("secondWorld: $secondWorld");
+  print("thirdWorld: $thirdWorld");
+  print("fourthWorld: $fourthWorld");
+  print("fifthWorld: $fifthWorld");
+  print("sixthWorld: $sixthWorld");
+  print("seventhWorld: $seventhWorld");
   // jawaban nomor 3
   stdout.write("masukan nama depan kamu: ");
   String? namaDepan = stdin.readLineSync();
